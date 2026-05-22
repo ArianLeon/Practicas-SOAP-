@@ -1,0 +1,7 @@
+C:\Users\ASUS TUF\source\repos\Cliente_NET\Cliente_NET\obj\Debug\Cliente_NET.csproj.AssemblyReference.cache
+C:\Users\ASUS TUF\source\repos\Cliente_NET\Cliente_NET\obj\Debug\Cliente_NET.csproj.CoreCompileInputs.cache
+C:\Users\ASUS TUF\source\repos\Cliente_NET\Cliente_NET\bin\Debug\Cliente_NET.exe.config
+C:\Users\ASUS TUF\source\repos\Cliente_NET\Cliente_NET\bin\Debug\Cliente_NET.exe
+C:\Users\ASUS TUF\source\repos\Cliente_NET\Cliente_NET\bin\Debug\Cliente_NET.pdb
+C:\Users\ASUS TUF\source\repos\Cliente_NET\Cliente_NET\obj\Debug\Cliente_NET.exe
+C:\Users\ASUS TUF\source\repos\Cliente_NET\Cliente_NET\obj\Debug\Cliente_NET.pdb

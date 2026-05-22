@@ -1,0 +1,3 @@
+com\mycompany\servicio_web_soap\JakartaRestConfiguration.class
+com\mycompany\servicio_web_soap\resources\JakartaEE10Resource.class
+ws\WSOperaciones.class
